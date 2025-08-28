@@ -1,0 +1,120 @@
+.productForm {
+  background-color: #ad9be9;
+  border-radius: 10px;
+  padding: 30px 40px;
+  max-width: 100%;
+  width: 748px;
+  margin: 50px auto 0 auto;
+}
+.productForm_inputs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+.productForm_buttons {
+  margin-top: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+}
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+.input {
+  border: none;
+  border-radius: 8px;
+  background-color: white;
+  padding: 10px 16px;
+  outline: none;
+  width: 100%;
+  outline: none;
+  font-size: 16px;
+  color: #4d4e51;
+  transition: border 0.2s ease-in-out;
+  border: 1px solid #ccc;
+}
+.input:focus {
+  border: 1px solid #3f3f3f;
+}
+.fields_wrapper {
+  flex: 1;
+}
+.additionally {
+  width: 48%;
+}
+.error:not(:focus) {
+  border: 1px solid red;
+}
+.errorText {
+  color: red;
+}
+.button {
+  padding: 16px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #40005d;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+}
+.button:hover {
+  background-color: #600a89;
+}
+
+.product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  max-width: 100%;
+  width: 748px;
+  margin: 10px auto;
+  background-color: #4b4b4b;
+  color: #fff;
+}
+.date {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid white;
+  border-radius: 10px;
+  font-weight: 700;
+  background-color: #2a2a2a2a;
+  padding: 8px 24px;
+}
+.tovar {
+  font-size: 22px;
+  font-weight: 600;
+}
+.price {
+  padding: 18px 10px;
+  border: 1px solid white;
+  border-radius: 10px;
+  background-color: #40005d;
+  font-weight: 700;
+  width: 70px;
+  text-align: center;
+}
+.buy {
+  background-color: #4a026b;
+  padding: 16px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  font-weight: 700;
+  color: white;
+}
+.buy:hover {
+  background-color: #40005d;
+}
+.extra {
+  background-color: #2a2a2a;
+}
